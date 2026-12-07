@@ -3,11 +3,11 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Jaziba`, `Srijana`
+- Group members: Jaziba, Srijana, Dipesh Kumar Kushwaha, Suraj Kumar Yadav
 - Roles (first half → second half):  
-  - Research Lead: Srijana
-  - Discussion Lead: Jaziba
-  - Scribe & Synthesiser: Jaziba + Srijana
+  - Research Lead: Srijana, Jaziba
+  - Discussion Lead: Suraj
+  - Scribe & Synthesiser: Dipesh
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `CASE 1 -  AI Hiring System and Indirect Discrimination`
