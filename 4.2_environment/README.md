@@ -66,7 +66,6 @@ Google Cloud provides a Carbon Footprint tool that allows customers to examine b
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
 
 Google faces several environmental challenges when choosing locations for data centres. Some locations offer faster network connections and lower latency, but their electricity may come from carbon-intensive sources. Other locations may have cleaner electricity but may be further away from users. Therefore, companies must balance network performance, electricity availability and environmental impact. Water is another important concern because some data centres use evaporative cooling systems, which consume water during the cooling process. Air-based or alternative cooling systems can reduce water consumption, although they may increase electricity requirements depending on the climate and design. Water demand may also increase during hot weather when cooling systems work harder. The International Energy Agency highlights that data-centre growth can create local electricity-grid pressure, making better energy planning and flexible operations important.
----
 
 ## 3) Case B — Digital platform
 
@@ -96,18 +95,17 @@ YouTube's main workloads include video uploading, video processing, storage, rec
 
 YouTube does not publish separate water consumption or Water Usage Effectiveness(WUE) figures for its platform. However, it relies on Google's wider data-centre infrastructure, which requires water and electricity for cooling and operation. Google reported that its data centres consumed approximately 10,523 million gallons of water in 2025. Water consumption can become a concern when facilities operate in areas experiencing water shortages, particularly during hot weather. YouTube and Google should provide more detailed information about the water used to support video streaming, including regional consumption, cooling methods and peak-day water demand.
 
-
 ## 4) Two concrete recommendations (≈150–200 words total)
 - **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
 - **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
 
 For the operator:
 
-Google should increase its investment in 24/7 carbon-free electricity by purchasing and developing renewable energy and energy storage projects in the regions where its data centres operate. It should also publish more detailed regional information about electricity emissions and water consumptions. This would help engineers identify cleaner locations and reduce pressure on local water resources.
+Google should boost its investment in 24/7 carbon-free energy by developing and purchasing renewable power and storage projects in the regions where its data centres operate. Additionally, publishing more granular regional data on water consumption and electricity emissions would help engineers identify cleaner locations and reduce strain on local water supplies.
 
 For the platform:
 
-YouTube should introduce more carbon-aware scheduling for background activities such as video processing, analytics and backups. These activities could run in regions or time periods with cleaner electricity. YouTube should also improve video compression to reduce unnecessary data transfer while maintaining video quality. Finally, publishing a separate environmental report would help users understand the platform's actual environmental impact.
+YouTube should expand carbon-aware scheduling for background tasks like backups, analytics, and video processing, running them during times and in regions with greener electricity. It should also upgrade video compression to minimize unnecessary data transfer without sacrificing quality. Finally, releasing a separate environmental report would help users understand the platform's true ecological impact.
 
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
